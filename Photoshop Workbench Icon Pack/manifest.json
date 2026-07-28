@@ -1,0 +1,23 @@
+{
+  "Version": "1.0.0",
+  "UUID": "com.ulanzi.icon.PhotoshopWorkbench",
+  "Author": "Jean Almeida",
+  "Name": "Photoshop Workbench Icon Pack",
+  "Description": "118 icons for Ulanzi Studio: detailed Adobe Photoshop command icons: adjustments, 3D tools and retouching, ready to drop onto any key.",
+  "Descriptions": {
+    "en": "118 icons for Ulanzi Studio: detailed Adobe Photoshop command icons: adjustments, 3D tools and retouching, ready to drop onto any key.",
+    "pt": "118 ícones para o Ulanzi Studio: ícones detalhados de comandos do Adobe Photoshop: ajustes, ferramentas 3D e retoque, prontos a usar em qualquer tecla.",
+    "es": "118 iconos para Ulanzi Studio: iconos detallados de comandos de Adobe Photoshop: ajustes, herramientas 3D y retoque, listos para cualquier tecla.",
+    "de": "118 Icons für Ulanzi Studio: detaillierte Adobe-Photoshop-Befehls-Icons: Anpassungen, 3D-Werkzeuge und Retusche, bereit für jede Taste.",
+    "fr": "118 icônes pour Ulanzi Studio : icônes détaillées de commandes Adobe Photoshop : réglages, outils 3D et retouche, prêtes pour n'importe quelle touche.",
+    "it": "118 icone per Ulanzi Studio: icone dettagliate dei comandi di Adobe Photoshop: regolazioni, strumenti 3D e ritocco, pronte per qualsiasi tasto.",
+    "ru": "118 иконок для Ulanzi Studio: подробные иконки команд Adobe Photoshop: коррекция, 3D-инструменты и ретушь, готовые для любой клавиши.",
+    "ja": "Ulanzi Studio 用の118個のアイコン。調整・3Dツール・レタッチなど、Adobe Photoshopの詳細なコマンドアイコンを収録し、どのキーにもすぐに使えます。",
+    "ko": "Ulanzi Studio를 위한 118개의 아이콘: 조정, 3D 도구 및 리터칭 등 Adobe Photoshop 세부 명령 아이콘을(를) 담아 모든 키에 바로 사용할 수 있습니다.",
+    "zh": "118个图标，适用于 Ulanzi Studio：Adobe Photoshop 详细命令图标：调整、3D 工具和修饰，可直接用于任意按键。"
+  },
+  "Category": "Software",
+  "IconCount": 118,
+  "Format": "png",
+  "Animated": false
+}
