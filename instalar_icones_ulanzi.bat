@@ -2,7 +2,7 @@
 setlocal
 
 set "SRC=%~dp0Photoshop Workbench Icon Pack"
-set "DEST=%APPDATA%\UlanziStudio\Icons\Photoshop_Workbench"
+set "DEST=%APPDATA%\Ulanzi\UlanziDeck\Icons\Photoshop_Workbench"
 
 echo Installing Photoshop Workbench Icon Pack...
 

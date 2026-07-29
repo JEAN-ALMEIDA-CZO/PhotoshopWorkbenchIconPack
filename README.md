@@ -1,4 +1,4 @@
-# Photoshop Workbench - Icon Pack for Ulanzi Studio
+# 🖌️ Photoshop Workbench - Icon Pack for Ulanzi Studio
 
 ![Photoshop Workbench Banner](Photoshop_Workbench_Icon_Pack.jpeg)
 
@@ -44,6 +44,9 @@ Photoshop Workbench Icon Pack/                    (repo root)
 ├── instalar_icones_ulanzi.command
 └── README.md
 ```
+
+> ⚠️ The **README, banner and installer scripts must stay at the repo root**, outside the `Photoshop Workbench Icon Pack/` folder. Only the icons and `manifest.json` belong inside it — that's the exact folder the installers copy from and the one Ulanzi Studio expects to import.
+
 ---
 
 # 🚀 Installation
@@ -87,13 +90,13 @@ If you prefer to install the icons manually:
 ### Windows
 
 ```text
-%APPDATA%\UlanziStudio\Icons\Photoshop_Workbench
+%APPDATA%\Ulanzi\UlanziDeck\Icons\Photoshop_Workbench
 ```
 
 ### macOS
 
 ```text
-~/Library/Application Support/UlanziStudio/Icons/Photoshop_Workbench
+~/Library/Application Support/Ulanzi/UlanziDeck/Icons/Photoshop_Workbench
 ```
 
 Copy everything from the inner `Photoshop Workbench Icon Pack/` folder (all `.png` files + `manifest.json`) into the destination folder above.

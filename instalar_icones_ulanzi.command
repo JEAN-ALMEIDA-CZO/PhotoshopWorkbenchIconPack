@@ -1,7 +1,7 @@
 #!/bin/bash
 BASE="$(cd "$(dirname "$0")" && pwd)"
 SRC="$BASE/Photoshop Workbench Icon Pack"
-DEST="$HOME/Library/Application Support/UlanziStudio/Icons/Photoshop_Workbench"
+DEST="$HOME/Library/Application Support/Ulanzi/UlanziDeck/Icons/Photoshop_Workbench"
 
 echo "Installing Photoshop Workbench Icon Pack..."
 
